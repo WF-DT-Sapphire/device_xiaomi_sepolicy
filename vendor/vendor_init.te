@@ -6,3 +6,6 @@ set_prop(vendor_init, vendor_nfc_prop)
 
 # Allow vendor_init to set thermal prop
 set_prop(vendor_init, vendor_thermal_normal_prop)
+
+# Allow vendor init to set Bluetooth MAC property
+set_prop(vendor_init, vendor_btmac_prop)
